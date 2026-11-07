@@ -1,68 +1,113 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2ea043,1b4332,0d1117&height=180&section=header&text=Srujan%20M%20K&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descSize=18" alt="Header Banner" width="100%" />
+</p>
+
+<p align="center">
   <a href="https://github.com/SRUJAN17-MK">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=420&text=Hello!%20I'm" alt="Hello! I&#39;m" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;AI+%26+Cloud+Enthusiast;Building+KrishiDrive+%26+Sarathi;DSA+in+Java+%26+Daily+LeetCode;Open+Source+Contributor" alt="Typing SVG" />
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/srujan-m-k-b8b555" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:srujanmk58@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/SRUJAN17-MK" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/sru_ju_17" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+---
+
 ### 🚀 About Me
 
-🔭 &nbsp;I'm currently working on **building Sarathi - an AI-powered  business transport management**  
-🌱 &nbsp;I'm currently learning **Computer Science, AI, Full Stack Development, and Cloud Technologies**  
-👯 &nbsp;I'm looking to collaborate on **Open-source projects, Full Stack Web Apps, and AI Solutions**  
-🤔 &nbsp;I'm looking for help with **System Design, Cloud Deployment(AWS), and Backend Scalability**
+- 🔭 **Current Focus:** Building **[KrishiDrive](https://github.com/SRUJAN17-MK/KrishiDrive)** — an AI-driven smart agriculture, disease detection & logistics platform for Indian farmers.
+- 🚚 **Also Developing:** **[Sarathi](https://github.com/SRUJAN17-MK/sarthika)** — intelligent fleet transport & business supply-chain management.
+- 🌱 **Learning & Exploring:** Cloud Architecture (AWS / Azure / GCP), High-Performance Distributed Systems, and Applied AI/ML.
+- 💡 **Problem Solving:** Actively practicing Data Structures & Algorithms with Java and **[Daily LeetCode](https://github.com/SRUJAN17-MK/dailyleetcode)**.
+- 👯 **Collaboration:** Open to collaborate on impactful full-stack web applications, AI microservices, and open-source software.
+- 💬 **Ask me about:** JavaScript, React, Node.js, Express, Python, SQL, REST APIs, and System Design.
+
+---
 
 ### 🛠️ Tech Stack
 
+#### 💻 Programming Languages
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+</p>
+
+#### 🌐 Frontend Development
+<p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+</p>
+
+#### ⚙️ Backend & APIs
+<p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
+
+#### 🗄️ Databases & Data
+<p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+</p>
+
+#### ☁️ Cloud, DevOps & Tools
+<p align="left">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
-### 🔗 Connect With Me
+---
 
-<p align="left">
-  <a href="https://linkedin.com/in/www.linkedin.com/in/srujan-m-k-b8b555" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/sru_ju_17" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:srujanmk58@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+### 🌟 Featured Projects
 
-### 📊 GitHub Stats
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[KrishiDrive](https://github.com/SRUJAN17-MK/KrishiDrive)** | Smart agriculture logistics platform featuring live mandi prices, real crop disease detection, weather analytics, and transport route booking. | React, Node.js, Express, Leaflet, PWA |
+| **[AI Video Summarizer](https://github.com/SRUJAN17-MK/ai-video-summarizer)** | Automated content summarization tool extracting insights and timestamps from long-form video files. | Python, AI/LLM, Flask/FastAPI |
+| **[ParkNav](https://github.com/SRUJAN17-MK/parkNav)** | Automated parking slot discovery, allocation, and reservation management system for smart buildings. | Full Stack, Node.js, Database |
+| **[Daily LeetCode & DSA](https://github.com/SRUJAN17-MK/dailyleetcode)** | Continuous competitive programming, algorithm optimization, and problem-solving tracking in Java. | Java, DSA, Algorithms |
+
+---
+
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=SRUJAN17-MK&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=SRUJAN17-MK&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=SRUJAN17-MK&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&hide_border=true&bg_color=00000000&count_private=true" alt="SRUJAN17-MK GitHub stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=SRUJAN17-MK&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&hide_border=true&bg_color=00000000&langs_count=8" alt="Top Languages" />
 </p>
-
-### 📈 Contribution Graph
-
-
-
 
 <p align="center">
   <img
@@ -72,12 +117,18 @@
   />
 </p>
 
+---
 
-### 💭 Dev Quote
+### 💭 Daily Dev Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+<!-- DEV_QUOTE_START -->
+> "I Never Gave Up On Country Music Because I Knew What I Was Doing Was Not That Bad."
+>
+> — **Willie Nelson**
+<!-- DEV_QUOTE_END -->
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/SRUJAN17-MK">SRUJAN17-MK</a></i></p>
+
+<p align="center">
+  <i>⭐️ Designed with care by <a href="https://github.com/SRUJAN17-MK">SRUJAN17-MK</a></i>
+</p>
