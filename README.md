@@ -164,9 +164,9 @@ _Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time 
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Allah is the Greatest. I'm just the greatest boxer."
+> "The Way You See People Is The Way You Treat Them."
 >
-> — **Muhammad Ali**
+> — **Zig Ziglar**
 <!-- DEV_QUOTE_END -->
 
 ---
