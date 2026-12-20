@@ -102,6 +102,18 @@
 
 ---
 
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SRUJAN17-MK/srujanmk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SRUJAN17-MK/srujanmk/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SRUJAN17-MK/srujanmk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+---
+
 ### 📊 GitHub Analytics
 
 <p align="center">
@@ -117,14 +129,45 @@
   />
 </p>
 
+<!-- GITHUB_STATS_START -->
+| Metric | Value |
+| :--- | :--- |
+| 📦 **Public Repositories** | 14 |
+| ⭐ **Total Stars** | 1 |
+| 🍴 **Total Forks** | 0 |
+| 👥 **Followers / Following** | 1 / 2 |
+| 💻 **Top Languages (by repos)** | JavaScript (5), TypeScript (2), Python (2), Java (1), Jupyter Notebook (1) |
+<!-- GITHUB_STATS_END -->
+
+---
+
+### ⚡ Recent GitHub Activity
+
+<!-- RECENT_ACTIVITY_START -->
+- ⭐ Starred [madhu-kadkol/Cloud-Computing-Serverless-Image-Processing-System](https://github.com/madhu-kadkol/Cloud-Computing-Serverless-Image-Processing-System) `(2026-12-09)`
+- ✨ Created branch `main` in [SRUJAN17-MK/smart-meter-energy-analytics](https://github.com/SRUJAN17-MK/smart-meter-energy-analytics) `(2026-12-01)`
+- 🚀 Pushed updates to [SRUJAN17-MK/smart-meter-energy-analytics](https://github.com/SRUJAN17-MK/smart-meter-energy-analytics) on `main` `(2026-12-01)`
+- ✨ Created branch `main` in [SRUJAN17-MK/TruthLens](https://github.com/SRUJAN17-MK/TruthLens) `(2026-11-29)`
+- 🚀 Pushed updates to [SRUJAN17-MK/TruthLens](https://github.com/SRUJAN17-MK/TruthLens) on `main` `(2026-11-29)`
+- 🚀 Pushed updates to [SRUJAN17-MK/TruthLens](https://github.com/SRUJAN17-MK/TruthLens) on `main` `(2026-11-29)`
+<!-- RECENT_ACTIVITY_END -->
+
+---
+
+### ⏱️ Coding Activity (WakaTime)
+
+<!-- WAKATIME_START -->
+_Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time and language breakdown._
+<!-- WAKATIME_END -->
+
 ---
 
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "I Never Gave Up On Country Music Because I Knew What I Was Doing Was Not That Bad."
+> "Allah is the Greatest. I'm just the greatest boxer."
 >
-> — **Willie Nelson**
+> — **Muhammad Ali**
 <!-- DEV_QUOTE_END -->
 
 ---

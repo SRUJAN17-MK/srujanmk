@@ -1,39 +1,37 @@
-import json
-import urllib.request
-from pathlib import Path
+"""Update the daily developer quote section in README.md."""
 
-url = "https://dummyjson.com/quotes/random"
+from __future__ import annotations
 
-req = urllib.request.Request(
-    url,
-    headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-)
+from readme_utils import fetch_json, replace_section
 
-try:
-    with urllib.request.urlopen(req, timeout=20) as response:
-        data = json.loads(response.read())
-    quote = data["quote"].replace("\n", " ").strip()
-    author = data["author"].strip()
-except Exception as e:
-    print(f"Failed to fetch live quote ({e}), using default fallback.")
-    quote = "First, solve the problem. Then, write the code."
-    author = "John Johnson"
+START_MARKER = "<!-- DEV_QUOTE_START -->"
+END_MARKER = "<!-- DEV_QUOTE_END -->"
 
-readme = Path("README.md")
-content = readme.read_text(encoding="utf-8")
+FALLBACK_QUOTE = "First, solve the problem. Then, write the code."
+FALLBACK_AUTHOR = "John Johnson"
 
-start = "<!-- DEV_QUOTE_START -->"
-end = "<!-- DEV_QUOTE_END -->"
 
-if start not in content or end not in content:
-    raise ValueError("Quote markers missing in README")
+def get_quote() -> tuple[str, str]:
+    """Fetch a random quote from DummyJSON, falling back gracefully on error."""
+    try:
+        data = fetch_json("https://dummyjson.com/quotes/random", timeout=20)
+        quote = str(data["quote"]).replace("\n", " ").strip()
+        author = str(data["author"]).strip()
+        if quote and author:
+            return quote, author
+    except Exception as exc:
+        print(f"Failed to fetch live quote ({type(exc).__name__}: {exc}); using fallback.")
 
-new_quote = f"> \"{quote}\"\n>\n> — **{author}**"
+    return FALLBACK_QUOTE, FALLBACK_AUTHOR
 
-before, remaining = content.split(start, 1)
-_, after = remaining.split(end, 1)
 
-content = before + start + "\n" + new_quote + "\n" + end + after
+def main() -> None:
+    quote, author = get_quote()
+    new_quote = f'> "{quote}"\n>\n> — **{author}**'
+    changed = replace_section(START_MARKER, END_MARKER, new_quote)
+    status = "updated" if changed else "unchanged"
+    print(f"Daily developer quote {status}: '{quote}' — {author}")
 
-readme.write_text(content, encoding="utf-8")
-print(f"Daily developer quote updated successfully: '{quote}' — {author}")
+
+if __name__ == "__main__":
+    main()

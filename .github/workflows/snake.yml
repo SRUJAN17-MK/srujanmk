@@ -1,0 +1,52 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate Contribution Snake SVGs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate light and dark snake SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Verify generated SVG files
+        run: |
+          for file in dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg; do
+            if [ ! -s "$file" ]; then
+              echo "Error: $file was not generated or is empty."
+              exit 1
+            fi
+            echo "Verified $file ($(wc -c < "$file") bytes)"
+          done
+
+      - name: Publish SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          allow_empty_commit: false
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          commit_message: "chore: update contribution snake SVGs"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

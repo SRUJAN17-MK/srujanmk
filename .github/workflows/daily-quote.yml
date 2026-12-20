@@ -1,0 +1,43 @@
+name: Daily Developer Quote
+
+on:
+  schedule:
+    # Runs daily at 00:17 UTC
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-quote-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-quote:
+    name: Update Daily Quote
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Update daily quote
+        run: python scripts/update_quote.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No changes to README.md; skipping commit."
+          else
+            git commit -m "chore: update daily developer quote"
+            git push
+          fi
