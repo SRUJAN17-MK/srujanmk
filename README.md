@@ -165,9 +165,9 @@ _Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time 
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "The Way You See People Is The Way You Treat Them."
+> "Praise Allah, for by praise His blessings multiply."
 >
-> — **Zig Ziglar**
+> — **Umar ibn Al-Khattāb (R.A)**
 <!-- DEV_QUOTE_END -->
 
 ---
