@@ -165,9 +165,9 @@ _Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time 
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Praise Allah, for by praise His blessings multiply."
+> "Real Loss Is Only Possible When You Love Something More Than You Love Yourself."
 >
-> — **Umar ibn Al-Khattāb (R.A)**
+> — **Robin Williams**
 <!-- DEV_QUOTE_END -->
 
 ---
