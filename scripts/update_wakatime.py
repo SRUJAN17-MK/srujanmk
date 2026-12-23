@@ -50,13 +50,17 @@ def main() -> None:
         print("WAKATIME_API_KEY is not configured; skipping WakaTime update gracefully.")
         return
 
-    token = base64.b64encode(f"{api_key}:".encode("utf-8")).decode("ascii")
-    headers = {"Authorization": f"Basic {token}"}
+    if api_key.startswith("waka_"):
+        token = base64.b64encode(f"{api_key}:".encode("utf-8")).decode("ascii")
+        headers = {"Authorization": f"Basic {token}"}
+    else:
+        headers = {"Authorization": f"Bearer {api_key}"}
 
     try:
         payload = fetch_json(WAKATIME_STATS_URL, headers=headers, timeout=20)
     except urllib.error.HTTPError as exc:
-        print(f"WakaTime API returned HTTP {exc.code}; skipping update gracefully.")
+        body = exc.read().decode("utf-8", errors="replace")
+        print(f"WakaTime API returned HTTP {exc.code}: {body}; skipping update gracefully.")
         return
     except Exception as exc:
         print(f"Failed to fetch WakaTime stats ({type(exc).__name__}); skipping gracefully.")
