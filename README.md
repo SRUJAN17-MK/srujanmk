@@ -158,7 +158,13 @@
 ### ⏱️ Coding Activity (WakaTime)
 
 <!-- WAKATIME_START -->
-_Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time and language breakdown._
+**Last 7 Days Coding Time:** `3 hrs 15 mins`
+
+```text
+Other          3 hrs 5 mins   ███████████████████░  95.0%
+YAML           5 mins         █░░░░░░░░░░░░░░░░░░░   2.9%
+Python         4 mins         ░░░░░░░░░░░░░░░░░░░░   2.2%
+```
 <!-- WAKATIME_END -->
 
 ---
