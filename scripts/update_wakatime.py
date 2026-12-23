@@ -50,7 +50,7 @@ def main() -> None:
         print("WAKATIME_API_KEY is not configured; skipping WakaTime update gracefully.")
         return
 
-    if api_key.startswith("waka_"):
+    if api_key.startswith("waka_") and not api_key.startswith("waka_tok_"):
         token = base64.b64encode(f"{api_key}:".encode("utf-8")).decode("ascii")
         headers = {"Authorization": f"Basic {token}"}
     else:
