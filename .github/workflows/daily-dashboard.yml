@@ -43,5 +43,6 @@ jobs:
             echo "No changes to DAILY.md; skipping commit."
           else
             git commit -m "chore: update daily developer dashboard"
+            git pull --rebase origin main
             git push
           fi

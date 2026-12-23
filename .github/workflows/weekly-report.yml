@@ -43,5 +43,6 @@ jobs:
             echo "No changes to WEEKLY_REPORT.md; skipping commit."
           else
             git commit -m "chore: update weekly developer activity report"
+            git pull --rebase origin main
             git push
           fi
