@@ -166,9 +166,9 @@ _Connect `WAKATIME_API_KEY` in repository secrets to display weekly coding time 
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Real Loss Is Only Possible When You Love Something More Than You Love Yourself."
+> "We Make Up Horrors To Help Us Cope With The Real Ones."
 >
-> — **Robin Williams**
+> — **Stephen King**
 <!-- DEV_QUOTE_END -->
 
 ---
