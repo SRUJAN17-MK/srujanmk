@@ -6,9 +6,9 @@
 
 ## 💡 Quote of the Day
 
-> "A Man Wrapped Up In Himself Makes A Very Small Bundle."
+> "Your heart knows the way. Run in that direction."
 >
-> — **Benjamin Franklin**
+> — **Rumi**
 
 ---
 
@@ -26,7 +26,7 @@
 | 📦 **Public Repositories** | 14 |
 | 👥 **Followers** | 1 |
 | ⚡ **Recent Public Events (last 30 fetched)** | 9 |
-| ⏱️ **WakaTime (Last 7 Days)** | `Not configured` |
+| ⏱️ **WakaTime (Last 7 Days)** | `3 hrs 15 mins` |
 
 ---
 
