@@ -1,0 +1,47 @@
+name: Weekly Developer Activity Report
+
+on:
+  schedule:
+    # Runs weekly on Sunday at 05:00 UTC
+    - cron: "0 5 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-report-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-weekly:
+    name: Generate WEEKLY_REPORT.md
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate weekly developer report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: python scripts/generate_weekly_report.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add WEEKLY_REPORT.md
+          if git diff --cached --quiet; then
+            echo "No changes to WEEKLY_REPORT.md; skipping commit."
+          else
+            git commit -m "chore: update weekly developer activity report"
+            git push
+          fi

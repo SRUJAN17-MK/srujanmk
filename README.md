@@ -180,5 +180,10 @@ Python         4 mins         ░░░░░░░░░░░░░░░░�
 ---
 
 <p align="center">
+  <a href="DAILY.md">📅 Daily Developer Dashboard</a> •
+  <a href="WEEKLY_REPORT.md">📊 Weekly Activity Report</a>
+</p>
+
+<p align="center">
   <i>⭐️ Designed with care by <a href="https://github.com/SRUJAN17-MK">SRUJAN17-MK</a></i>
 </p>

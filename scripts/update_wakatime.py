@@ -44,26 +44,37 @@ def format_wakatime_markdown(payload: dict) -> str:
     return "\n".join(lines)
 
 
+def fetch_wakatime_stats(api_key: str) -> dict | None:
+    """Fetch last-7-days WakaTime stats using Bearer (OAuth) or Basic (API key) auth."""
+    cleaned_key = api_key.strip()
+    if not cleaned_key:
+        return None
+
+    if cleaned_key.startswith("waka_") and not cleaned_key.startswith("waka_tok_"):
+        token = base64.b64encode(f"{cleaned_key}:".encode("utf-8")).decode("ascii")
+        headers = {"Authorization": f"Basic {token}"}
+    else:
+        headers = {"Authorization": f"Bearer {cleaned_key}"}
+
+    try:
+        return fetch_json(WAKATIME_STATS_URL, headers=headers, timeout=20)
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")
+        print(f"WakaTime API returned HTTP {exc.code}: {body}; skipping update gracefully.")
+        return None
+    except Exception as exc:
+        print(f"Failed to fetch WakaTime stats ({type(exc).__name__}); skipping gracefully.")
+        return None
+
+
 def main() -> None:
     api_key = os.environ.get("WAKATIME_API_KEY", "").strip()
     if not api_key:
         print("WAKATIME_API_KEY is not configured; skipping WakaTime update gracefully.")
         return
 
-    if api_key.startswith("waka_") and not api_key.startswith("waka_tok_"):
-        token = base64.b64encode(f"{api_key}:".encode("utf-8")).decode("ascii")
-        headers = {"Authorization": f"Basic {token}"}
-    else:
-        headers = {"Authorization": f"Bearer {api_key}"}
-
-    try:
-        payload = fetch_json(WAKATIME_STATS_URL, headers=headers, timeout=20)
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")
-        print(f"WakaTime API returned HTTP {exc.code}: {body}; skipping update gracefully.")
-        return
-    except Exception as exc:
-        print(f"Failed to fetch WakaTime stats ({type(exc).__name__}); skipping gracefully.")
+    payload = fetch_wakatime_stats(api_key)
+    if payload is None:
         return
 
     markdown = format_wakatime_markdown(payload)
