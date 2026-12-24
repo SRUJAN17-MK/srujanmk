@@ -172,9 +172,9 @@ Python         4 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "We Make Up Horrors To Help Us Cope With The Real Ones."
+> "Life is a difficult game. You can win it only by retaining your birthright to be a person."
 >
-> — **Stephen King**
+> — **Abdul Kalam**
 <!-- DEV_QUOTE_END -->
 
 ---
