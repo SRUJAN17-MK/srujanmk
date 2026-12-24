@@ -135,7 +135,7 @@
 | 📦 **Public Repositories** | 14 |
 | ⭐ **Total Stars** | 1 |
 | 🍴 **Total Forks** | 0 |
-| 👥 **Followers / Following** | 1 / 2 |
+| 👥 **Followers / Following** | 2 / 2 |
 | 💻 **Top Languages (by repos)** | JavaScript (5), TypeScript (2), Python (2), Java (1), Jupyter Notebook (1) |
 <!-- GITHUB_STATS_END -->
 
