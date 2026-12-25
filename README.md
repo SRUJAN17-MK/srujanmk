@@ -172,9 +172,9 @@ Python         4 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Life is a difficult game. You can win it only by retaining your birthright to be a person."
+> "There is no capital more useful than intellect and wisdom, and there is no indigence more injurious than ignorance and unawareness."
 >
-> — **Abdul Kalam**
+> — **Ali ibn Abi Talib (R.A)**
 <!-- DEV_QUOTE_END -->
 
 ---
