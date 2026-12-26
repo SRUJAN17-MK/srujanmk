@@ -172,9 +172,9 @@ YAML           5 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "There is no capital more useful than intellect and wisdom, and there is no indigence more injurious than ignorance and unawareness."
+> "The Earth is the most powerful and energetic planet."
 >
-> — **Ali ibn Abi Talib (R.A)**
+> — **Abdul Kalam**
 <!-- DEV_QUOTE_END -->
 
 ---
