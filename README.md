@@ -132,11 +132,11 @@
 <!-- GITHUB_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| 📦 **Public Repositories** | 14 |
+| 📦 **Public Repositories** | 15 |
 | ⭐ **Total Stars** | 1 |
 | 🍴 **Total Forks** | 0 |
 | 👥 **Followers / Following** | 2 / 3 |
-| 💻 **Top Languages (by repos)** | JavaScript (5), TypeScript (2), Python (2), Java (1), Jupyter Notebook (1) |
+| 💻 **Top Languages (by repos)** | JavaScript (5), TypeScript (3), Python (2), Java (1), Jupyter Notebook (1) |
 <!-- GITHUB_STATS_END -->
 
 ---
