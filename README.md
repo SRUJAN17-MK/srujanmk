@@ -172,7 +172,7 @@ YAML           5 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "The Earth is the most powerful and energetic planet."
+> "Confidence and hard work is the best medicine to kill the disease called failure. It will make you successful person."
 >
 > — **Abdul Kalam**
 <!-- DEV_QUOTE_END -->
