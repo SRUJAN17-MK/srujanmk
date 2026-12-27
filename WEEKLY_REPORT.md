@@ -1,6 +1,6 @@
 # 📊 Weekly Developer Activity Report
 
-> Window: `2026-12-16` to `2026-12-23` (UTC) · User: **[SRUJAN17-MK](https://github.com/SRUJAN17-MK)** · [Back to Profile](README.md)
+> Window: `2026-12-20` to `2026-12-27` (UTC) · User: **[SRUJAN17-MK](https://github.com/SRUJAN17-MK)** · [Back to Profile](README.md)
 
 ---
 
@@ -8,27 +8,29 @@
 
 | Metric | Count |
 | :--- | :--- |
-| 📦 **Public Repositories** | 14 |
-| 👥 **Followers** | 1 |
+| 📦 **Public Repositories** | 15 |
+| 👥 **Followers** | 2 |
 | ⚡ **Public Events (7d)** | 3 |
-| 🚀 **Push Events / Commits (7d)** | 3 / 0 |
+| 🚀 **Push Events / Commits (7d)** | 2 / 0 |
 | 🔀 **Pull Request Events (7d)** | 0 |
 | 🐛 **Issue Events (7d)** | 0 |
 | ⭐ **Stars / Forks Given (7d)** | 0 / 0 |
 
 ### Most Active Repositories (Last 7 Days)
 
-- [SRUJAN17-MK/srujanmk](https://github.com/SRUJAN17-MK/srujanmk) — 3 event(s)
+- [SRUJAN17-MK/universe](https://github.com/SRUJAN17-MK/universe) — 1 event(s)
+- [SRUJAN17-MK/software-mini-project](https://github.com/SRUJAN17-MK/software-mini-project) — 1 event(s)
+- [SRUJAN17-MK/srujanmk](https://github.com/SRUJAN17-MK/srujanmk) — 1 event(s)
 
 ---
 
 ## ⏱️ WakaTime Coding Summary
 
-**Total Coding Time (Last 7 Days):** `3 hrs 15 mins`
+**Total Coding Time (Last 7 Days):** `7 hrs 29 mins`
 
-- **Other**: 3 hrs 5 mins (95.0%)
-- **YAML**: 5 mins (2.9%)
-- **Python**: 4 mins (2.2%)
+- **Other**: 6 hrs 10 mins (82.6%)
+- **Python**: 1 hr 12 mins (16.2%)
+- **YAML**: 5 mins (1.2%)
 
 ---
 
