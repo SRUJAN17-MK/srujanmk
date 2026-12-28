@@ -172,9 +172,9 @@ YAML           5 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Confidence and hard work is the best medicine to kill the disease called failure. It will make you successful person."
+> "The Undiscovered Country From Whose Bourn No Traveler Returns."
 >
-> — **Abdul Kalam**
+> — **William Shakespeare**
 <!-- DEV_QUOTE_END -->
 
 ---
