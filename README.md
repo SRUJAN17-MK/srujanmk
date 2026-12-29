@@ -172,9 +172,9 @@ YAML           5 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "The Undiscovered Country From Whose Bourn No Traveler Returns."
+> "He who is greedy is disgraced; he who discloses his hardship will always be humiliated; he who has no control over his tongue will often have to face discomfort."
 >
-> — **William Shakespeare**
+> — **Ali ibn Abi Talib (R.A)**
 <!-- DEV_QUOTE_END -->
 
 ---
