@@ -1,4 +1,4 @@
-# 📅 Daily Developer Dashboard — December 28, 2026
+# 📅 Daily Developer Dashboard — December 29, 2026
 
 > Automated daily snapshot for **[SRUJAN17-MK](https://github.com/SRUJAN17-MK)** · [Back to Profile](README.md)
 
@@ -6,15 +6,15 @@
 
 ## 💡 Quote of the Day
 
-> "India has to be transformed into a developed nation, a prosperous nation and a healthy nation, with a value system."
+> "Potentially, A Government Is The Most Dangerous Threat To Man'S Rights: It Holds A Legal Monopoly On The Use Of Physical Force Against Legally Disarmed Victims."
 >
-> — **Abdul Kalam**
+> — **Ayn Rand**
 
 ---
 
 ## 🔥 Daily Motivation
 
-**Make it work, make it clean, then make it fast.**
+**Every complex problem is a sequence of small, solvable steps.**
 
 ---
 
@@ -22,20 +22,20 @@
 
 | Metric | Value |
 | :--- | :--- |
-| 📅 **Date (UTC)** | `2026-12-28` (Day 362) |
-| 📦 **Public Repositories** | 15 |
+| 📅 **Date (UTC)** | `2026-12-29` (Day 363) |
+| 📦 **Public Repositories** | 16 |
 | 👥 **Followers** | 2 |
-| ⚡ **Recent Public Events (last 30 fetched)** | 13 |
-| ⏱️ **WakaTime (Last 7 Days)** | `7 hrs 19 mins` |
+| ⚡ **Recent Public Events (last 30 fetched)** | 14 |
+| ⏱️ **WakaTime (Last 7 Days)** | `9 hrs 34 mins` |
 
 ---
 
 ## 🎯 Daily Coding Challenge
 
-- **Problem:** Sliding Window Maximum
-- **Topic:** Monotonic Deque
-- **Difficulty:** Hard
-- **Goal:** Maintain a decreasing deque in O(n) time.
+- **Problem:** LRU Cache
+- **Topic:** Design / LinkedHashMap
+- **Difficulty:** Medium
+- **Goal:** Implement get and put in O(1) average time.
 
 - [ ] Read & understand constraints
 - [ ] Write a clean solution with edge-case tests
@@ -45,7 +45,7 @@
 
 ## 🌟 Programming Fun Fact
 
-Python is named after the British comedy troupe Monty Python, not the snake.
+Git was created by Linus Torvalds in 2005 in just about two weeks to manage Linux kernel development.
 
 ---
 
