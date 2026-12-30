@@ -172,9 +172,9 @@ YAML           5 mins         ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "He who is greedy is disgraced; he who discloses his hardship will always be humiliated; he who has no control over his tongue will often have to face discomfort."
+> "When I Am Presented With Good Work, I Accept It. Wherever It Is."
 >
-> — **Ali ibn Abi Talib (R.A)**
+> — **Phylicia Rashad**
 <!-- DEV_QUOTE_END -->
 
 ---
