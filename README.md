@@ -171,9 +171,9 @@ Python         2 hrs 48 mins  █████░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "When I Am Presented With Good Work, I Accept It. Wherever It Is."
+> "Always consider your intellect to be lacking; otherwise too much faith in it surely leads to error."
 >
-> — **Phylicia Rashad**
+> — **Ali ibn Abi Talib (R.A)**
 <!-- DEV_QUOTE_END -->
 
 ---
