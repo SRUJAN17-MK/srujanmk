@@ -172,9 +172,9 @@ YAML           1 min          ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "Always consider your intellect to be lacking; otherwise too much faith in it surely leads to error."
+> "When a man puts me a question, I judge of his intelligence."
 >
-> — **Ali ibn Abi Talib (R.A)**
+> — **Umar ibn Al-Khattāb (R.A)**
 <!-- DEV_QUOTE_END -->
 
 ---
