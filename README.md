@@ -172,9 +172,9 @@ YAML           1 min          ░░░░░░░░░░░░░░░░�
 ### 💭 Daily Dev Quote
 
 <!-- DEV_QUOTE_START -->
-> "When a man puts me a question, I judge of his intelligence."
+> "The Best Way To Get A Bad Law Repealed Is To Enforce It Strictly."
 >
-> — **Umar ibn Al-Khattāb (R.A)**
+> — **Abraham Lincoln**
 <!-- DEV_QUOTE_END -->
 
 ---
