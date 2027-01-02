@@ -1,4 +1,4 @@
-# 📅 Daily Developer Dashboard — January 01, 2027
+# 📅 Daily Developer Dashboard — January 02, 2027
 
 > Automated daily snapshot for **[SRUJAN17-MK](https://github.com/SRUJAN17-MK)** · [Back to Profile](README.md)
 
@@ -6,15 +6,15 @@
 
 ## 💡 Quote of the Day
 
-> "That's okay, I'm still the Greatest."
+> "Be A Yardstick Of Quality. Some People Aren'T Used To An Environment Where Excellence Is Expected."
 >
-> — **Muhammad Ali**
+> — **Steve Jobs**
 
 ---
 
 ## 🔥 Daily Motivation
 
-**Read the error message carefully — it is usually telling you the exact truth.**
+**Make it work, make it clean, then make it fast.**
 
 ---
 
@@ -22,20 +22,20 @@
 
 | Metric | Value |
 | :--- | :--- |
-| 📅 **Date (UTC)** | `2027-01-01` (Day 1) |
+| 📅 **Date (UTC)** | `2027-01-02` (Day 2) |
 | 📦 **Public Repositories** | 16 |
 | 👥 **Followers** | 2 |
-| ⚡ **Recent Public Events (last 30 fetched)** | 11 |
-| ⏱️ **WakaTime (Last 7 Days)** | `6 hrs 42 mins` |
+| ⚡ **Recent Public Events (last 30 fetched)** | 9 |
+| ⏱️ **WakaTime (Last 7 Days)** | `6 hrs 12 mins` |
 
 ---
 
 ## 🎯 Daily Coding Challenge
 
-- **Problem:** Valid Parentheses
-- **Topic:** Stack
-- **Difficulty:** Easy
-- **Goal:** Handle all bracket pairs cleanly and test edge cases.
+- **Problem:** Sliding Window Maximum
+- **Topic:** Monotonic Deque
+- **Difficulty:** Hard
+- **Goal:** Maintain a decreasing deque in O(n) time.
 
 - [ ] Read & understand constraints
 - [ ] Write a clean solution with edge-case tests
@@ -45,7 +45,7 @@
 
 ## 🌟 Programming Fun Fact
 
-Ada Lovelace published the first algorithm intended for a machine (Charles Babbage's Analytical Engine) in 1843.
+Python is named after the British comedy troupe Monty Python, not the snake.
 
 ---
 
